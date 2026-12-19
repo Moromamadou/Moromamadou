@@ -43,7 +43,7 @@ universitaires et personnelles.
 
 ## 💼 Expériences professionnelles
 
-<!--
+
 MODÈLE À COMPLÉTER AVEC UNE EXPÉRIENCE RÉELLE
 
 ### [Nom de l'entreprise]
@@ -64,7 +64,7 @@ MODÈLE À COMPLÉTER AVEC UNE EXPÉRIENCE RÉELLE
 
 **Environnement technique :** [Outils réellement utilisés]
 
--->
+
 
 ### L'Institut Paris Region
 
