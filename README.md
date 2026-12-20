@@ -148,6 +148,26 @@ et sa valorisation cartographique.
 Retrouvez une sélection de mes réalisations,
 méthodologies et travaux techniques en géomatique.
 
+<!--
+CARTE VEOLIA À INTÉGRER APRÈS VALIDATION
+
+### Veolia
+
+**SIG – Réseaux et Assainissement**
+
+Axes techniques à confirmer :
+
+- Gestion patrimoniale des réseaux d'assainissement
+- Automatisation Python et SQL
+- Contrôle qualité des données
+- Développement WebSIG
+- Cartographie technique
+- Tableaux de bord et reporting
+
+Dépôt :
+https://github.com/Moromamadou/Realisations-sig-veolia
+-->
+
 <table>
 <tr>
 <td width="50%" valign="top">
@@ -232,9 +252,36 @@ méthodologies et travaux techniques en géomatique.
 ## Parcours professionnel
 
 <!--
-Emplacement réservé à une expérience professionnelle
-supplémentaire après validation de l'entreprise,
-des dates, du contrat et des missions réalisées.
+EXPÉRIENCE À VALIDER AVANT PUBLICATION
+
+### Veolia
+
+**Chargé de projets géomatiques – Réseaux et Assainissement**
+
+`Février 2026 – Septembre 2026` · `CDD`
+
+Missions proposées à confirmer :
+
+- Gestion, structuration et actualisation des bases
+  de données patrimoniales des réseaux d'assainissement.
+- Automatisation des traitements SIG avec Python et SQL.
+- Intégration et consolidation de données multisources.
+- Contrôles de conformité géométrique, attributaire
+  et topologique des réseaux.
+- Développement et maintenance d'applications WebSIG.
+- Production de cartographies techniques et d'indicateurs.
+- Création de tableaux de bord et reporting opérationnel.
+- Mise en place de processus de traitement automatisés.
+- Documentation technique et accompagnement des utilisateurs.
+
+**Environnement technique à confirmer**
+
+`ArcGIS Pro` `ArcGIS Enterprise` `Python` `SQL`
+`Experience Builder` `PostgreSQL/PostGIS`
+
+[Consulter les réalisations détaillées](https://github.com/Moromamadou/Realisations-sig-veolia)
+
+---
 -->
 
 ### L'Institut Paris Region
@@ -393,6 +440,30 @@ Les projets présentés porteront notamment sur :
 - Administration de bases spatiales
 - Développement WebSIG
 - Datavisualisation et reporting
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**Analyse territoriale**
+
+- Analyse spatiale
+- Aménagement du territoire
+- Accessibilité territoriale
+- Environnement
+- Aide à la décision
+
+</td>
+<td width="50%" valign="top">
+
+**Gestion de projets SIG**
+
+- Recueil des besoins métiers
+- Coordination technique
+- Contrôle qualité
+- Documentation
+- Formation et support utilisateurs
 
 </td>
 </tr>
