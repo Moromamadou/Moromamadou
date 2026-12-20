@@ -46,7 +46,7 @@ universitaires et personnelles.
 
 MODÈLE À COMPLÉTER AVEC UNE EXPÉRIENCE RÉELLE
 
-### [Nom de l'entreprise]
+### sarp
 
 **Technicien SIG – Réseaux humides**
 
@@ -70,7 +70,7 @@ MODÈLE À COMPLÉTER AVEC UNE EXPÉRIENCE RÉELLE
 
 **Géomaticien – Chargé de projets SIG**
 
-Octobre 2023 – Avril 2026 | Alternance et CDD
+Octobre 2023 – Avril 2026 | 
 
 - Gestion, structuration et actualisation des bases
   de données géographiques et des référentiels territoriaux.
@@ -95,7 +95,7 @@ Python, ModelBuilder, OpenRouteService.
 
 **Technicien SIG – Réseaux et Patrimoine**
 
-Septembre 2022 – Août 2023 | Alternance
+Septembre 2022 – Août 2023 | 
 
 - Gestion et actualisation des bases de données
   patrimoniales des réseaux d'eau potable
