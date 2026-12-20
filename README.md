@@ -281,9 +281,6 @@ méthodologies et travaux techniques en géomatique.
 
 **Localisation :** Gonesse, France
 
-*Fiche à rapprocher du contrat et des missions
-personnellement effectuées avant publication.*
-
 - Développement de scripts d'automatisation Python et SQL
   pour l'intégration, le contrôle qualité et la mise à jour
   des données géographiques.
