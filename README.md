@@ -168,7 +168,7 @@ Documentation technique en préparation,
 
 `ArcGIS Enterprise` `Python` `SQL` `WebSIG`
 
-[![Documentation](https://img.shields.io/badge/Documentation-163B65?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Moromamadou/Realisations-sig-veolia)
+[![Consulter](https://img.shields.io/badge/Documentation-163B65?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Moromamadou/Realisations-sig-veolia)
 
 </td>
 <td width="50%" valign="top">
