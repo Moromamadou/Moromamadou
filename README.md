@@ -1,25 +1,35 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0B192C,50:163B65,100:087E8B&height=220&section=header&text=Moro%20Mamadou%20SANE&fontSize=38&fontColor=FFFFFF&fontAlignY=38&desc=G%C3%A9omaticien%20%7C%20Charg%C3%A9%20de%20projets%20SIG&descSize=19&descAlignY=60" alt="Moro Mamadou SANE"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0B192C,50:163B65,100:087E8B&amp;height=220&amp;section=header&amp;text=Moro%20Mamadou%20SANE&amp;fontSize=38&amp;fontColor=FFFFFF&amp;fontAlignY=38&amp;desc=G%C3%A9omaticien%20%7C%20Charg%C3%A9%20de%20projets%20SIG&amp;descSize=19&amp;descAlignY=60" alt="Moro Mamadou SANE">
 
-### RÉSEAUX · PATRIMOINE · DATA · AUTOMATISATION
+<h3>RÉSEAUX · PATRIMOINE · DATA · AUTOMATISATION</h3>
 
-**Gestion des infrastructures | Ingénierie des données géographiques | WebSIG**
+<p><strong>Gestion des infrastructures | Ingénierie des données géographiques | WebSIG</strong></p>
 
-![Localisation](https://img.shields.io/badge/Paris-France-163B65?style=flat-square&logo=googlemaps&logoColor=white)
-![Formation](https://img.shields.io/badge/Formation-Master%20G%C3%A9omatique-163B65?style=flat-square)
-![Expérience](https://img.shields.io/badge/Exp%C3%A9rience-4%2B%20ans-087E8B?style=flat-square)
+<p>
+<img src="https://img.shields.io/badge/Paris-France-163B65?style=flat-square&amp;logo=googlemaps&amp;logoColor=white" alt="Localisation">
+<img src="https://img.shields.io/badge/Formation-Master%20G%C3%A9omatique-163B65?style=flat-square" alt="Formation">
+<img src="https://img.shields.io/badge/Exp%C3%A9rience-4%2B%20ans-087E8B?style=flat-square" alt="Expérience">
+</p>
 
-[![Email](https://img.shields.io/badge/Contact-Email-163B65?style=for-the-badge&logo=gmail&logoColor=white)](mailto:moromamadousane1998@gmail.com)
-[![GitHub](https://img.shields.io/badge/Portfolio-GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Moromamadou)
+<p>
+<a href="mailto:moromamadousane1998@gmail.com">
+<img src="https://img.shields.io/badge/Contact-Email-163B65?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email">
+</a>
+<a href="https://github.com/Moromamadou">
+<img src="https://img.shields.io/badge/Portfolio-GitHub-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub">
+</a>
+</p>
 
-[Profil](#profil-professionnel) •
-[Compétences](#compétences-techniques) •
-[Réalisations](#réalisations-professionnelles) •
-[Expériences](#parcours-professionnel) •
-[Formation](#formation) •
-[Contact](#contact)
+<p>
+<a href="#profil-professionnel">Profil</a> •
+<a href="#compétences-techniques">Compétences</a> •
+<a href="#réalisations-professionnelles">Réalisations</a> •
+<a href="#parcours-professionnel">Expériences</a> •
+<a href="#formation">Formation</a> •
+<a href="#contact">Contact</a>
+</p>
 
 </div>
 
@@ -45,53 +55,49 @@ et sa valorisation cartographique.
 
 ### Domaines d'expertise
 
-<table>
+<table width="100%">
 <tr>
 <td width="50%" valign="top">
-
-**Gestion patrimoniale**
-
-- Réseaux d'eau potable
-- Réseaux d'assainissement
-- Réseaux viaires et infrastructures
-- Référentiels géographiques
-- Plans de récolement
-
+<h3>Gestion patrimoniale</h3>
+<ul>
+<li>Réseaux d'eau potable</li>
+<li>Réseaux d'assainissement</li>
+<li>Réseaux viaires et infrastructures</li>
+<li>Référentiels géographiques</li>
+<li>Plans de récolement</li>
+</ul>
 </td>
 <td width="50%" valign="top">
-
-**Ingénierie des données**
-
-- Bases de données spatiales
-- Intégration de données multisources
-- Structuration des données
-- Contrôle qualité
-- Automatisation des traitements
-
+<h3>Ingénierie des données</h3>
+<ul>
+<li>Bases de données spatiales</li>
+<li>Intégration de données multisources</li>
+<li>Structuration des données</li>
+<li>Contrôle qualité</li>
+<li>Automatisation des traitements</li>
+</ul>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-
-**Analyse spatiale et cartographie**
-
-- Analyse de réseaux
-- Accessibilité territoriale
-- Cartographie technique
-- Indicateurs territoriaux
-- Analyse diachronique
-
+<h3>Analyse spatiale et cartographie</h3>
+<ul>
+<li>Analyse de réseaux</li>
+<li>Accessibilité territoriale</li>
+<li>Cartographie technique</li>
+<li>Indicateurs territoriaux</li>
+<li>Analyse diachronique</li>
+</ul>
 </td>
 <td width="50%" valign="top">
-
-**Solutions SIG et WebSIG**
-
-- Applications cartographiques
-- Valorisation des données
-- Gestion des accès utilisateurs
-- Suivi opérationnel
-- Accompagnement des utilisateurs
-
+<h3>Solutions SIG et WebSIG</h3>
+<ul>
+<li>Applications cartographiques</li>
+<li>Valorisation des données</li>
+<li>Gestion des accès utilisateurs</li>
+<li>Suivi opérationnel</li>
+<li>Accompagnement des utilisateurs</li>
+</ul>
 </td>
 </tr>
 </table>
@@ -148,83 +154,117 @@ et sa valorisation cartographique.
 Retrouvez une sélection de réalisations,
 méthodologies et travaux techniques en géomatique.
 
-<table>
+<table width="100%">
 <tr>
 <td width="50%" valign="top">
 
-### Veolia
+<h3>Veolia</h3>
 
-**SIG – Réseaux et Assainissement**
+<p><strong>SIG – Réseaux et Assainissement</strong></p>
 
-Documentation technique en préparation,
-à rattacher aux missions professionnelles effectives.
+<p><em>Documentation technique à rattacher aux missions professionnelles effectives.</em></p>
 
-- Gestion patrimoniale des réseaux d'assainissement
-- Automatisation Python et SQL
-- Contrôle qualité des données
-- Applications cartographiques WebSIG
-- Pipelines de traitement automatisés
-- Tableaux de bord et reporting
+<ul>
+<li>Gestion patrimoniale des réseaux d'assainissement</li>
+<li>Automatisation Python et SQL</li>
+<li>Contrôle qualité des données</li>
+<li>Applications cartographiques WebSIG</li>
+<li>Pipelines de traitement automatisés</li>
+<li>Tableaux de bord et reporting</li>
+</ul>
 
-`ArcGIS Enterprise` `Python` `SQL` `WebSIG`
+<p>
+<code>ArcGIS Enterprise</code>
+<code>Python</code>
+<code>SQL</code>
+<code>WebSIG</code>
+</p>
 
-[![Consulter](https://img.shields.io/badge/Documentation-163B65?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Moromamadou/Realisations-sig-veolia)
+<a href="https://github.com/Moromamadou/Realisations-sig-veolia">
+<img src="https://img.shields.io/badge/Documentation-163B65?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Documentation Veolia">
+</a>
 
 </td>
 <td width="50%" valign="top">
 
-### L'Institut Paris Region
+<h3>L'Institut Paris Region</h3>
 
-**Gestion de projets SIG et analyse territoriale**
+<p><strong>Gestion de projets SIG et analyse territoriale</strong></p>
 
-- Gestion des référentiels géographiques
-- Réseaux d'assainissement
-- Analyse des réseaux viaires
-- Accessibilité piétonne
-- Automatisation Python
-- Analyse spatiale et suivi de projets
+<ul>
+<li>Gestion des référentiels géographiques</li>
+<li>Réseaux d'assainissement</li>
+<li>Analyse des réseaux viaires</li>
+<li>Accessibilité piétonne</li>
+<li>Automatisation Python</li>
+<li>Analyse spatiale et suivi de projets</li>
+</ul>
 
-`ArcGIS Pro` `Python` `ModelBuilder` `WebSIG`
+<p>
+<code>ArcGIS Pro</code>
+<code>Python</code>
+<code>ModelBuilder</code>
+<code>WebSIG</code>
+</p>
 
-[![Consulter](https://img.shields.io/badge/Consulter%20les%20r%C3%A9alisations-163B65?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Moromamadou/Realisations-sig-institut-paris-region)
+<a href="https://github.com/Moromamadou/Realisations-sig-institut-paris-region">
+<img src="https://img.shields.io/badge/Consulter%20les%20r%C3%A9alisations-163B65?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Réalisations IPR">
+</a>
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### AKVO / G4 Ingénierie
+<h3>AKVO / G4 Ingénierie</h3>
 
-**Gestion patrimoniale des réseaux humides**
+<p><strong>Gestion patrimoniale des réseaux humides</strong></p>
 
-- Eau potable et assainissement
-- Intégration des plans DWG/DXF
-- Administration PostgreSQL/PostGIS
-- Contrôles topologiques
-- Cartographie technique
-- Accompagnement des utilisateurs
+<ul>
+<li>Eau potable et assainissement</li>
+<li>Intégration des plans DWG/DXF</li>
+<li>Administration PostgreSQL/PostGIS</li>
+<li>Contrôles topologiques</li>
+<li>Cartographie technique</li>
+<li>Accompagnement des utilisateurs</li>
+</ul>
 
-`QGIS` `PostGIS` `SQL` `AutoCAD`
+<p>
+<code>QGIS</code>
+<code>PostGIS</code>
+<code>SQL</code>
+<code>AutoCAD</code>
+</p>
 
-[![Consulter](https://img.shields.io/badge/Consulter%20les%20r%C3%A9alisations-163B65?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Moromamadou/Realisations-sig-akvo-g4-ingenierie)
+<a href="https://github.com/Moromamadou/Realisations-sig-akvo-g4-ingenierie">
+<img src="https://img.shields.io/badge/Consulter%20les%20r%C3%A9alisations-163B65?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Réalisations AKVO">
+</a>
 
 </td>
 <td width="50%" valign="top">
 
-### Mairie de Ziguinchor
+<h3>Mairie de Ziguinchor</h3>
 
-**Cartographie et acquisition de données terrain**
+<p><strong>Cartographie et acquisition de données terrain</strong></p>
 
-- Cartographie des réseaux humides
-- Cartographie de la voirie
-- Relevés GPS/GNSS
-- Géoréférencement
-- Numérisation de plans
-- Gestion du patrimoine communal
+<ul>
+<li>Cartographie des réseaux humides</li>
+<li>Cartographie de la voirie</li>
+<li>Relevés GPS/GNSS</li>
+<li>Géoréférencement</li>
+<li>Numérisation de plans</li>
+<li>Gestion du patrimoine communal</li>
+</ul>
 
-`QGIS` `GPS/GNSS` `Topographie`
+<p>
+<code>QGIS</code>
+<code>GPS/GNSS</code>
+<code>Topographie</code>
+</p>
 
-[![Consulter](https://img.shields.io/badge/Consulter%20les%20r%C3%A9alisations-163B65?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Moromamadou/Realisations-sig-ziguinchor)
+<a href="https://github.com/Moromamadou/Realisations-sig-ziguinchor">
+<img src="https://img.shields.io/badge/Consulter%20les%20r%C3%A9alisations-163B65?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Réalisations Ziguinchor">
+</a>
 
 </td>
 </tr>
@@ -238,7 +278,8 @@ Documentation technique en préparation,
 
 **Chargé de projets géomatiques – Réseaux et Assainissement**
 
-`Février 2026 – Septembre 2026` · `CDD`
+![Contrat](https://img.shields.io/badge/Contrat-CDD-163B65?style=flat-square)
+![Période](https://img.shields.io/badge/P%C3%A9riode-F%C3%A9vrier%20%C3%A0%20septembre%202026-087E8B?style=flat-square)
 
 **Localisation :** Gonesse, France
 
@@ -272,11 +313,12 @@ personnellement effectuées avant publication.*
 
 **Géomaticien – Chargé de projets SIG**
 
-`Octobre 2023 – Décembre 2025`
+![Contrat](https://img.shields.io/badge/Contrat-Alternance%20%2B%20CDD-163B65?style=flat-square)
+![Période](https://img.shields.io/badge/P%C3%A9riode-Octobre%202023%20%C3%A0%20d%C3%A9cembre%202025-087E8B?style=flat-square)
 
-`Alternance : octobre 2023 – août 2025`
+**Alternance :** Octobre 2023 – Août 2025
 
-`CDD : septembre – décembre 2025`
+**CDD :** Septembre 2025 – Décembre 2025
 
 - Gestion, structuration et actualisation des bases
   de données géographiques et des référentiels territoriaux.
@@ -308,7 +350,8 @@ personnellement effectuées avant publication.*
 
 **Technicien SIG – Réseaux et Patrimoine**
 
-`Septembre 2022 – Août 2023` · `Alternance`
+![Contrat](https://img.shields.io/badge/Contrat-Alternance-163B65?style=flat-square)
+![Période](https://img.shields.io/badge/P%C3%A9riode-Septembre%202022%20%C3%A0%20ao%C3%BBt%202023-087E8B?style=flat-square)
 
 - Gestion et actualisation des bases de données
   patrimoniales des réseaux d'eau potable
@@ -340,7 +383,9 @@ personnellement effectuées avant publication.*
 
 **Cartographe – Technicien SIG Réseaux**
 
-`Août 2020 – Septembre 2021`
+![Période](https://img.shields.io/badge/P%C3%A9riode-Ao%C3%BBt%202020%20%C3%A0%20septembre%202021-087E8B?style=flat-square)
+
+**Localisation :** Ziguinchor, Sénégal
 
 - Cartographie des réseaux d'eau potable,
   d'assainissement et de voirie.
@@ -374,7 +419,7 @@ personnellement effectuées avant publication.*
 
 ## Projets universitaires
 
-Documentation en cours de préparation.
+*Documentation en cours de préparation.*
 
 Les projets présentés porteront notamment sur :
 
@@ -403,53 +448,49 @@ Les projets présentés porteront notamment sur :
 
 ## Domaines d'intérêt
 
-<table>
+<table width="100%">
 <tr>
 <td width="50%" valign="top">
-
-**Réseaux et infrastructures**
-
-- Eau potable et assainissement
-- Réseaux électriques
-- Télécommunications
-- Voirie et infrastructures
-- Gestion patrimoniale
-
+<h3>Réseaux et infrastructures</h3>
+<ul>
+<li>Eau potable et assainissement</li>
+<li>Réseaux électriques</li>
+<li>Télécommunications</li>
+<li>Voirie et infrastructures</li>
+<li>Gestion patrimoniale</li>
+</ul>
 </td>
 <td width="50%" valign="top">
-
-**Data et innovation**
-
-- Ingénierie des données géographiques
-- Automatisation et ETL
-- Administration de bases spatiales
-- Développement WebSIG
-- Datavisualisation et reporting
-
+<h3>Data et innovation</h3>
+<ul>
+<li>Ingénierie des données géographiques</li>
+<li>Automatisation et ETL</li>
+<li>Administration de bases spatiales</li>
+<li>Développement WebSIG</li>
+<li>Datavisualisation et reporting</li>
+</ul>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-
-**Analyse territoriale**
-
-- Analyse spatiale
-- Aménagement du territoire
-- Accessibilité territoriale
-- Environnement
-- Aide à la décision
-
+<h3>Analyse territoriale</h3>
+<ul>
+<li>Analyse spatiale</li>
+<li>Aménagement du territoire</li>
+<li>Accessibilité territoriale</li>
+<li>Environnement</li>
+<li>Aide à la décision</li>
+</ul>
 </td>
 <td width="50%" valign="top">
-
-**Gestion de projets SIG**
-
-- Recueil des besoins métiers
-- Coordination technique
-- Contrôle qualité
-- Documentation technique
-- Formation et support utilisateurs
-
+<h3>Gestion de projets SIG</h3>
+<ul>
+<li>Recueil des besoins métiers</li>
+<li>Coordination technique</li>
+<li>Contrôle qualité</li>
+<li>Documentation technique</li>
+<li>Formation et support utilisateurs</li>
+</ul>
 </td>
 </tr>
 </table>
@@ -474,22 +515,28 @@ identifiées comme telles.
 
 <div align="center">
 
-### Moro Mamadou SANE
+<h3>Moro Mamadou SANE</h3>
 
-**Géomaticien | Chargé de projets SIG**
+<p><strong>Géomaticien | Chargé de projets SIG</strong></p>
 
-Réseaux · Patrimoine · Données géographiques
+<p>Réseaux · Patrimoine · Données géographiques</p>
 
-Paris, France
+<p>Paris, France</p>
 
-[![Email](https://img.shields.io/badge/Envoyer%20un%20email-163B65?style=for-the-badge&logo=gmail&logoColor=white)](mailto:moromamadousane1998@gmail.com)
-[![GitHub](https://img.shields.io/badge/Mon%20GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Moromamadou)
+<p>
+<a href="mailto:moromamadousane1998@gmail.com">
+<img src="https://img.shields.io/badge/Envoyer%20un%20email-163B65?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email">
+</a>
+<a href="https://github.com/Moromamadou">
+<img src="https://img.shields.io/badge/Mon%20GitHub-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub">
+</a>
+</p>
 
----
+<hr>
 
-*La donnée géographique au service de la connaissance,
-de la gestion des infrastructures et de l'aide à la décision.*
+<p><em>La donnée géographique au service de la connaissance,
+de la gestion des infrastructures et de l'aide à la décision.</em></p>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0B192C,50:163B65,100:087E8B&height=100&section=footer" alt=""/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0B192C,50:163B65,100:087E8B&amp;height=100&amp;section=footer" alt="Pied de page">
 
 </div>
