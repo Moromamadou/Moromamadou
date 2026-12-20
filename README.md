@@ -145,31 +145,32 @@ et sa valorisation cartographique.
 
 ## Réalisations professionnelles
 
-Retrouvez une sélection de mes réalisations,
+Retrouvez une sélection de réalisations,
 méthodologies et travaux techniques en géomatique.
 
-<!--
-CARTE VEOLIA À INTÉGRER APRÈS VALIDATION
+<table>
+<tr>
+<td width="50%" valign="top">
 
 ### Veolia
 
 **SIG – Réseaux et Assainissement**
 
-Axes techniques à confirmer :
+Documentation technique en préparation,
+à rattacher aux missions professionnelles effectives.
 
 - Gestion patrimoniale des réseaux d'assainissement
 - Automatisation Python et SQL
 - Contrôle qualité des données
-- Développement WebSIG
-- Cartographie technique
+- Applications cartographiques WebSIG
+- Pipelines de traitement automatisés
 - Tableaux de bord et reporting
 
-Dépôt :
-https://github.com/Moromamadou/Realisations-sig-veolia
--->
+`ArcGIS Enterprise` `Python` `SQL` `WebSIG`
 
-<table>
-<tr>
+[![Documentation](https://img.shields.io/badge/Documentation-163B65?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Moromamadou/Realisations-sig-veolia)
+
+</td>
 <td width="50%" valign="top">
 
 ### L'Institut Paris Region
@@ -188,6 +189,8 @@ https://github.com/Moromamadou/Realisations-sig-veolia
 [![Consulter](https://img.shields.io/badge/Consulter%20les%20r%C3%A9alisations-163B65?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Moromamadou/Realisations-sig-institut-paris-region)
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 ### AKVO / G4 Ingénierie
@@ -206,8 +209,6 @@ https://github.com/Moromamadou/Realisations-sig-veolia
 [![Consulter](https://img.shields.io/badge/Consulter%20les%20r%C3%A9alisations-163B65?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Moromamadou/Realisations-sig-akvo-g4-ingenierie)
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 ### Mairie de Ziguinchor
@@ -226,24 +227,6 @@ https://github.com/Moromamadou/Realisations-sig-veolia
 [![Consulter](https://img.shields.io/badge/Consulter%20les%20r%C3%A9alisations-163B65?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Moromamadou/Realisations-sig-ziguinchor)
 
 </td>
-<td width="50%" valign="top">
-
-### Projets techniques
-
-**Développement et ingénierie SIG**
-
-- Automatisation des contrôles qualité
-- Administration de bases spatiales
-- Développement WebSIG
-- Analyse de réseaux
-- Tableaux de bord
-- Gestion patrimoniale
-
-`Python` `SQL` `PostGIS` `JavaScript`
-
-*Documentation en cours de préparation.*
-
-</td>
 </tr>
 </table>
 
@@ -251,38 +234,39 @@ https://github.com/Moromamadou/Realisations-sig-veolia
 
 ## Parcours professionnel
 
-<!--
-EXPÉRIENCE À VALIDER AVANT PUBLICATION
-
-### Veolia
+### Veolia | Assainissement & Maintenance France
 
 **Chargé de projets géomatiques – Réseaux et Assainissement**
 
 `Février 2026 – Septembre 2026` · `CDD`
 
-Missions proposées à confirmer :
+**Localisation :** Gonesse, France
 
-- Gestion, structuration et actualisation des bases
-  de données patrimoniales des réseaux d'assainissement.
-- Automatisation des traitements SIG avec Python et SQL.
-- Intégration et consolidation de données multisources.
-- Contrôles de conformité géométrique, attributaire
-  et topologique des réseaux.
-- Développement et maintenance d'applications WebSIG.
-- Production de cartographies techniques et d'indicateurs.
-- Création de tableaux de bord et reporting opérationnel.
-- Mise en place de processus de traitement automatisés.
-- Documentation technique et accompagnement des utilisateurs.
+*Fiche à rapprocher du contrat et des missions
+personnellement effectuées avant publication.*
 
-**Environnement technique à confirmer**
+- Développement de scripts d'automatisation Python et SQL
+  pour l'intégration, le contrôle qualité et la mise à jour
+  des données géographiques.
+- Gestion et structuration des bases de données géographiques
+  relatives aux réseaux d'assainissement.
+- Développement et maintenance d'applications cartographiques
+  web avec ArcGIS Enterprise, Experience Builder et Web AppBuilder.
+- Production de cartographies techniques, d'analyses spatiales
+  et de tableaux de bord SIG.
+- Mise en place de pipelines de traitement automatisés :
+  planification, journalisation, supervision et gestion des erreurs.
+- Assistance aux utilisateurs et rédaction de documentation
+  technique.
 
-`ArcGIS Pro` `ArcGIS Enterprise` `Python` `SQL`
-`Experience Builder` `PostgreSQL/PostGIS`
+**Environnement technique**
 
-[Consulter les réalisations détaillées](https://github.com/Moromamadou/Realisations-sig-veolia)
+`ArcGIS Enterprise` `Experience Builder` `Web AppBuilder`
+`Python` `SQL`
+
+[Consulter la documentation](https://github.com/Moromamadou/Realisations-sig-veolia)
 
 ---
--->
 
 ### L'Institut Paris Region
 
@@ -412,6 +396,7 @@ Les projets présentés porteront notamment sur :
 | Administration de bases spatiales | PostgreSQL, PostGIS | En préparation |
 | Application cartographique interactive | Leaflet, JavaScript | En préparation |
 | Analyse spatiale des réseaux | Python, OpenRouteService | En préparation |
+| Pipelines de traitement de données | Python, SQL | En préparation |
 | Tableaux de bord et reporting | SIG, Python, SQL | En préparation |
 
 ---
@@ -462,7 +447,7 @@ Les projets présentés porteront notamment sur :
 - Recueil des besoins métiers
 - Coordination technique
 - Contrôle qualité
-- Documentation
+- Documentation technique
 - Formation et support utilisateurs
 
 </td>
@@ -475,6 +460,9 @@ Les projets présentés porteront notamment sur :
 
 Les réalisations présentées respectent les conditions
 de diffusion des données professionnelles.
+
+Aucune donnée confidentielle appartenant aux entreprises
+ou à leurs clients ne sera diffusée.
 
 Les illustrations réalisées à partir de données
 simulées ou reconstituées seront explicitement
