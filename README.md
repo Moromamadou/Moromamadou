@@ -50,7 +50,7 @@ MODÈLE À COMPLÉTER AVEC UNE EXPÉRIENCE RÉELLE
 
 **Technicien SIG – Réseaux humides**
 
-[Février-Septembre 2026] | CDD
+Février-Septembre 2026 | CDD
 
 - Gestion et actualisation des bases de données
   patrimoniales des réseaux humides.
