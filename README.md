@@ -46,21 +46,30 @@ universitaires et personnelles.
 
 MODÈLE À COMPLÉTER AVEC UNE EXPÉRIENCE RÉELLE
 
-### sarp
 
-**Technicien SIG – Réseaux humides**
+<!--
+## Chargé de projets géomatiques – Réseaux et Assainissement
 
-Février-Septembre 2026 | CDD
+**Entreprise :** Veolia
 
-- Gestion et actualisation des bases de données
-  patrimoniales des réseaux humides.
-- Exploitation et intégration des plans DWG/DXF.
-- Numérisation des canalisations et des ouvrages.
-- Administration de bases PostgreSQL/PostGIS.
-- Contrôles géométriques, attributaires et topologiques.
-- Automatisation des traitements SIG.
-- Production de plans techniques et de cartographies.
-- Suivi des indicateurs de qualité des données.
+**Période :** Février 2026 – Septembre 2026
+
+**Contrat :** CDD
+
+### Missions à confirmer
+
+- Gestion et structuration des bases de données géographiques
+  des réseaux d'assainissement.
+- Automatisation des traitements SIG avec Python et SQL.
+- Intégration, contrôle qualité et actualisation des données
+  patrimoniales.
+- Développement et maintenance d'applications WebSIG.
+- Production de cartographies techniques, d'analyses spatiales
+  et de tableaux de bord SIG.
+- Mise en place de processus de traitement automatisés.
+- Assistance aux utilisateurs et documentation technique.
+-->
+
 
 **Environnement technique :** ArcGIS Pro, Portal for ArcGIS,
 Python, ModelBuilder, Field Maps.
