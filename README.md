@@ -181,7 +181,7 @@ méthodologies et travaux techniques en géomatique.
 </p>
 
 <a href="https://github.com/Moromamadou/Realisations-sig-veolia">
-<img src="https://img.shields.io/badge/Documentation-163B65?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Documentation Veolia">
+<img src="https://img.shields.io/badge/Consulter%20les%20r%C3%A9alisations-163B65?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Consulter les réalisations">
 </a>
 
 </td>
@@ -208,7 +208,7 @@ méthodologies et travaux techniques en géomatique.
 </p>
 
 <a href="https://github.com/Moromamadou/Realisations-sig-institut-paris-region">
-<img src="https://img.shields.io/badge/Consulter%20les%20r%C3%A9alisations-163B65?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Réalisations IPR">
+<img src="https://img.shields.io/badge/Consulter%20les%20r%C3%A9alisations-163B65?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Consulter les réalisations">
 </a>
 
 </td>
@@ -237,7 +237,7 @@ méthodologies et travaux techniques en géomatique.
 </p>
 
 <a href="https://github.com/Moromamadou/Realisations-sig-akvo-g4-ingenierie">
-<img src="https://img.shields.io/badge/Consulter%20les%20r%C3%A9alisations-163B65?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Réalisations AKVO">
+<img src="https://img.shields.io/badge/Consulter%20les%20r%C3%A9alisations-163B65?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Consulter les réalisations">
 </a>
 
 </td>
@@ -263,7 +263,7 @@ méthodologies et travaux techniques en géomatique.
 </p>
 
 <a href="https://github.com/Moromamadou/Realisations-sig-ziguinchor">
-<img src="https://img.shields.io/badge/Consulter%20les%20r%C3%A9alisations-163B65?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Réalisations Ziguinchor">
+<img src="https://img.shields.io/badge/Consulter%20les%20r%C3%A9alisations-163B65?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Consulter les réalisations">
 </a>
 
 </td>
@@ -305,7 +305,7 @@ personnellement effectuées avant publication.*
 `ArcGIS Enterprise` `Experience Builder` `Web AppBuilder`
 `Python` `SQL`
 
-[Consulter les réalisations détaillées](https://github.com/Moromamadou/Realisations-sig-veolia)
+[![Consulter les réalisations](https://img.shields.io/badge/Consulter%20les%20r%C3%A9alisations-163B65?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Moromamadou/Realisations-sig-veolia)
 
 ---
 
@@ -342,7 +342,7 @@ personnellement effectuées avant publication.*
 `ArcGIS Pro` `Portal for ArcGIS` `Python`
 `ModelBuilder` `OpenRouteService`
 
-[Consulter les réalisations détaillées](https://github.com/Moromamadou/Realisations-sig-institut-paris-region)
+[![Consulter les réalisations](https://img.shields.io/badge/Consulter%20les%20r%C3%A9alisations-163B65?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Moromamadou/Realisations-sig-institut-paris-region)
 
 ---
 
@@ -375,7 +375,7 @@ personnellement effectuées avant publication.*
 `QGIS` `PostgreSQL` `PostGIS` `SQL`
 `AutoCAD` `DWG/DXF`
 
-[Consulter les réalisations détaillées](https://github.com/Moromamadou/Realisations-sig-akvo-g4-ingenierie)
+[![Consulter les réalisations](https://img.shields.io/badge/Consulter%20les%20r%C3%A9alisations-163B65?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Moromamadou/Realisations-sig-akvo-g4-ingenierie)
 
 ---
 
@@ -402,7 +402,7 @@ personnellement effectuées avant publication.*
 `QGIS` `GPS/GNSS` `Topographie`
 `Géoréférencement` `Cartographie`
 
-[Consulter les réalisations détaillées](https://github.com/Moromamadou/Realisations-sig-ziguinchor)
+[![Consulter les réalisations](https://img.shields.io/badge/Consulter%20les%20r%C3%A9alisations-163B65?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Moromamadou/Realisations-sig-ziguinchor)
 
 ---
 
