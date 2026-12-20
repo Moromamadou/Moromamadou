@@ -162,8 +162,6 @@ méthodologies et travaux techniques en géomatique.
 
 <p><strong>SIG – Réseaux et Assainissement</strong></p>
 
-<p><em>Documentation technique à rattacher aux missions professionnelles effectives.</em></p>
-
 <ul>
 <li>Gestion patrimoniale des réseaux d'assainissement</li>
 <li>Automatisation Python et SQL</li>
