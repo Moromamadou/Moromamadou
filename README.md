@@ -311,7 +311,7 @@ méthodologies et travaux techniques en géomatique.
 ![Contrat](https://img.shields.io/badge/Contrat-Alternance%20%2B%20CDD-163B65?style=flat-square)
 ![Période](https://img.shields.io/badge/P%C3%A9riode-Octobre%202023%20%C3%A0%20d%C3%A9cembre%202025-087E8B?style=flat-square)
 
-**Alternance :** Octobre 2023 – Août 2025
+Octobre 2023 – Août 2025
 
 **CDD :** Septembre 2025 – Décembre 2025
 
